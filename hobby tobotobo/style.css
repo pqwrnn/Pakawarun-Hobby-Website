@@ -1,0 +1,448 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(#af9692, #877372);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #FFEEDB;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+header {
+    background: #F7CBCB;
+    color: #574646;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+header h1 {
+    color: #574646;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #574646;
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+nav {
+    background: #FFEEDB;
+    padding: 20px;
+    border-bottom: 3px solid #E8B7B7;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    background: #4F4040;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+nav a:hover {
+    background: #463a3a;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(73, 3, 3, 0.3);
+}
+
+section {
+    padding: 40px 30px;
+}
+
+h2 {
+    color: #574646;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: 2em;
+}
+
+p {
+    line-height: 1.8;
+    color: #574646;
+    font-size: 1.1em;
+    padding-bottom: 15px;
+}
+
+.hobbies-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.hobby-card {
+    background: #FFD4D4;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.hobby-card:hover {
+    transform: translateY(-5px);
+    border-color: #E8B7B7;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.hobby-icon {
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #F7CBCB;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.cp { 
+    border-radius: 15px;
+    width: 250px;
+    height: 250px;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+.image-card {
+    background: #facdcd;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.image-card:hover {
+    transform: translateY(-5px);
+}
+
+.image-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.image-card h3 {
+    padding: 15px;
+    color: #877372;
+    text-align: center;
+}
+
+a:link {
+    color:#b77c7c;
+}
+
+a:hover {
+    color: #be7474;
+}
+
+a:visited {
+    color:#b77c7c;
+}
+
+.btn {
+    background-color: #4F4040;
+    border: none;
+    color: #daa5a5;
+    padding: 2px 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.card {
+    width: 320px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px #3e3d3d80;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.04);
+    box-shadow: 0 15px 40px #e3d3c9;
+}
+
+.card-content {
+    padding: 25px;
+    color: #e0e0e0;
+}
+
+.card-content h2 {
+    margin: 0 0 10px;
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+.card12 {background: #877372;}
+.card34 {background: #af9692;}
+
+.go-back-btn {
+    background-color: #4F4040;
+    text-align: center;
+    width: 192px;
+    height: 56px;
+    border-radius: 1rem;
+    border: none;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 30px;
+    color: #FFEEDB;
+    font-size: 1.25rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.go-back-btn:focus {
+    outline: none;
+}
+
+.go-back-btn:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px white, 0 0 0 4px #daa5a5;
+}
+
+.slider {
+    background-color: #daa5a5;
+    border-radius: 0.75rem;
+    height: 48px;
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 4px;
+    top: 4px;
+    z-index: 10;
+    transition: width 500ms ease;
+}
+
+.go-back-btn:hover .slider,
+.go-back-btn:focus-visible .slider {
+    width: 184px;
+}
+
+.btn-text {
+    display: inline-block;
+    transform: translateX(8px);
+}
+
+iframe {
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(136, 41, 41, 0.2);
+    max-width: 100%;
+}
+
+.spotify-container {
+    position: relative;
+    bottom: 10px;
+    padding-bottom: 50%;
+    height: 0;
+    overflow: hidden;
+}
+
+.spotify-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.no-underline-link {
+    text-decoration: none;
+}
+
+
+@media (max-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 35px 20px;
+    }
+    
+    header h1 {
+        font-size: 2em;
+    }
+    
+    header p {
+        font-size: 1em;
+    }
+    
+    section {
+        padding: 30px 20px;
+    }
+    
+    h2 {
+        font-size: 1.6em;
+    }
+    
+    nav a {
+        padding: 10px 18px;
+        font-size: 0.95em;
+    }
+    
+    .cp {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .card {
+        width: 280px;
+    }
+    
+    .image-card img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    header {
+        padding: 25px 15px;
+    }
+    
+    header h1 {
+        font-size: 1.6em;
+    }
+    
+    header p {
+        font-size: 0.95em;
+    }
+    
+    section {
+        padding: 20px 15px;
+    }
+    
+    h2 {
+        font-size: 1.4em;
+    }
+    
+    p {
+        font-size: 1em;
+    }
+    
+    nav {
+        padding: 15px 10px;
+    }
+    
+    nav ul {
+        gap: 8px;
+    }
+    
+    nav a {
+        padding: 10px 14px;
+        font-size: 0.85em;
+    }
+    
+    .cp {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .hobby-card {
+        padding: 20px;
+    }
+    
+    .hobby-icon {
+        font-size: 2.5em;
+    }
+    
+    .hobbies-list {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .card {
+        width: 100%;
+    }
+    
+    .card-container {
+        gap: 20px;
+        padding: 0 10px;
+    }
+    
+    .image-card img {
+        height: 180px;
+    }
+    
+    .gallery {
+        gap: 15px;
+        padding: 10px;
+    }
+    
+    .go-back-btn {
+        width: 160px;
+        height: 50px;
+        font-size: 1.1rem;
+    }
+    
+    footer {
+        padding: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .slider {
+        transition: none;
+    }
+}
